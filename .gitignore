@@ -1,0 +1,5 @@
+.env
+.idea/
+.vscode/
+/api/app/__pycache__/
+/api/*.pyc
